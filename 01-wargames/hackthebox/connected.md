@@ -41,7 +41,7 @@
     - 또한 ssl-cert가 존재
 2. `/etc/hosts` 수정
     - `echo "10.129.195.18 connected.htb" >> /etc/hosts`
-    - IP와 도메인, CN 추가
+    - IP와 도메인 추가
 3. 사이트 방문
     ![홈페이지](./images/connected/0-homepage.png)
     확인 가능한 내용은 다음과 같다
