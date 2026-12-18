@@ -6,3 +6,4 @@
 | 주차 | 주제 |
 |-------|------|
 | [1주차](./1week) | `php`, `web-server`, `server-side vulnerabilities` |
+| [2주차](./2week) | `web-server`, `DB`, `protocol` |
